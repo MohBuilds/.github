@@ -1,32 +1,65 @@
-# MohBuilds
+<img width="100%" src="https://raw.githubusercontent.com/MohBuilds/.github/main/profile/banner.png" alt="MohBuilds · Useful software for everyday problems. Muhammad Yekini, Lagos, Nigeria.">
 
-I’m [Muhammad Yekini](https://github.com/myekini), a data and AI engineer in Lagos, Nigeria. MohBuilds is where I build products and websites, from a running game for friends to a storefront for a local bakery.
+[**Meet the builder ↗**](https://myekini.vercel.app/)　 ·　 [LinkedIn](https://www.linkedin.com/in/myekini/)　 ·　 [Engineering work](https://github.com/myekini)　 ·　 [All repositories](https://github.com/orgs/MohBuilds/repositories)
 
-[**Portfolio ↗**](https://myekini.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/myekini/) · [Personal GitHub](https://github.com/myekini)
+I'm **Muhammad Yekini**, a data and AI engineer in Lagos. MohBuilds is my independent software studio. Most projects here start with a question I can try out with someone.
 
-## Explore the products
+## What if your evening walk could win your street?
 
-### [Runward](https://github.com/MohBuilds/Runward) · Who Runs Here
+<a href="https://who-runs-here.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/Runward/main/preview.jpg" alt="Who Runs Here, a walking league for friends"></a>
 
-Pick three places with friends. Walk or run there during the week. Whoever covers the most distance in a place holds it. [See how the game works →](https://github.com/MohBuilds/Runward#readme)
+**01　/　Runward**　 ·　 [Play Who Runs Here ↗](https://who-runs-here.vercel.app/)　 ·　 [Source](https://github.com/MohBuilds/Runward)
 
-### [KOBA](https://github.com/MohBuilds/koba) · Money coaching
+Pick three places. Invite a few friends. Walk or run to hold the most ground each week. The tricky bit is deciding what counts when a phone drifts outside the park. [Replay the GPS tests →](https://github.com/MohBuilds/Runward/blob/main/scripts/test-rules.ts)
 
-A financial coaching prototype that brings spending patterns, savings goals and questions about money into one conversation. [Explore the prototype →](https://github.com/MohBuilds/koba#readme)
+## Two more builds to explore
 
-### [Aries 11 Bakehouse](https://github.com/MohBuilds/Aries-Bakehouse) · Online ordering
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A bakery storefront where customers can browse pastries and small chops, paired with an admin console for the people running the shop. [Browse the project →](https://github.com/MohBuilds/Aries-Bakehouse#readme)
+**02　/　KOBA**
 
-## Portfolio sites
+<a href="https://github.com/MohBuilds/Koba"><img width="46%" src="https://raw.githubusercontent.com/MohBuilds/Koba/main/classic.jpg" alt="KOBA Classic"> <img width="46%" src="https://raw.githubusercontent.com/MohBuilds/Koba/main/stitch.jpg" alt="KOBA Stitch"></a>
 
-| Built for | Focus |
-| --- | --- |
-| [Khadijat Muhammad](https://github.com/MohBuilds/Khadijat_Muhammad_Portfolio) | Quality assurance engineering |
-| [Sofiat Daud](https://github.com/MohBuilds/Sofiat_Daud_Portfolio) | Public health research and community engagement |
-| [Sophiat Ismail](https://github.com/MohBuilds/Sophiat_Ismail_Portfolio) | Health, wellness and lifestyle writing |
-| [Naseef Abdulquadri](https://github.com/MohBuilds/Naseef_Abdulquadri_Portfolio) | Personal portfolio built with HTML, CSS and JavaScript |
+**What changes when you save ₦26,000?**
 
-## Data and AI engineering
+Try the same simulated transfer in two designs. Follow its effect on the account, the emergency fund and the coaching advice.
 
-My [engineering portfolio](https://myekini.vercel.app/) covers payments, reconciliation and cloud costs. Start with [CostTrail](https://github.com/myekini/CostTrail) to see how a team’s cloud bill can rise by $2,400 when the company’s total rises by just $600.
+[Compare both designs →](https://github.com/MohBuilds/Koba#the-two-designs)
+
+</td>
+<td width="50%" valign="top">
+
+**03　/　Aries 11 Bakehouse**
+
+<a href="https://github.com/MohBuilds/Aries_Bakehouse"><img width="46%" src="https://raw.githubusercontent.com/MohBuilds/Aries_Bakehouse/main/public/pwa-screenshots/menu-narrow.webp" alt="Bakery menu"> <img width="46%" src="https://raw.githubusercontent.com/MohBuilds/Aries_Bakehouse/main/public/pwa-screenshots/toppings-narrow.webp" alt="Choosing toppings"></a>
+
+**What happens after you choose a topping?**
+
+Follow a bakery order from the customer's basket to the kitchen. See how the shop manages variants, payments and delivery.
+
+[Trace an order →](https://github.com/MohBuilds/Aries_Bakehouse/blob/main/docs/ORDERING.md)
+
+</td>
+</tr>
+</table>
+
+## Four portfolios, four ways to tell a story
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/MohBuilds/Sofiat_Daud_Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/Sofiat_Daud_Portfolio/main/preview.jpg" alt="Indigo research portfolio"><br><strong>Sofiat Daud</strong></a> · Public health fieldwork</td>
+<td width="50%"><a href="https://github.com/MohBuilds/Khadijat_Muhammad_Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/Khadijat_Muhammad_Portfolio/main/preview.jpg" alt="Testing terminal on a dark interface"><br><strong>Khadijat Muhammad</strong></a> · QA automation</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/MohBuilds/Naseef_Abdulquadri_Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/Naseef_Abdulquadri_Portfolio/main/preview.jpg" alt="Medical student and photo gallery"><br><strong>Naseef Abdulquadri</strong></a> · Community health</td>
+<td width="50%"><a href="https://github.com/MohBuilds/Sophiat_Ismail_Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/Sophiat_Ismail_Portfolio/main/preview.jpg" alt="Health writing portfolio"><br><strong>Sophiat Ismail</strong></a> · Editorial writing</td>
+</tr>
+</table>
+
+## Behind the products
+
+Why did one team's cloud bill rise **$2,400** when company spending rose only **$600**? My [CostTrail walkthrough](https://github.com/myekini/CostTrail) uses a synthetic month-end close to show where the other $1,800 went.
+
+[**Explore my engineering portfolio ↗**](https://myekini.vercel.app/)　 ·　 [Talk to me on LinkedIn](https://www.linkedin.com/in/myekini/)
