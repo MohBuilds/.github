@@ -57,13 +57,13 @@ Try the same simulated transfer in two designs. Follow its effect on the account
 
 **06　/　Aries 11 Bakehouse**
 
-<a href="https://github.com/MohBuilds/Aries_Bakehouse"><img width="46%" src="https://raw.githubusercontent.com/MohBuilds/Aries_Bakehouse/main/public/pwa-screenshots/menu-narrow.webp" alt="Bakery menu"> <img width="46%" src="https://raw.githubusercontent.com/MohBuilds/Aries_Bakehouse/main/public/pwa-screenshots/toppings-narrow.webp" alt="Choosing toppings"></a>
+<a href="https://github.com/MohBuilds/AriesBakehouse"><img width="46%" src="https://raw.githubusercontent.com/MohBuilds/AriesBakehouse/main/public/pwa-screenshots/menu-narrow.webp" alt="Bakery menu"> <img width="46%" src="https://raw.githubusercontent.com/MohBuilds/AriesBakehouse/main/public/pwa-screenshots/toppings-narrow.webp" alt="Choosing toppings"></a>
 
 **What happens after you choose a topping?**
 
 Follow a bakery order from the customer's basket to the kitchen. See how the shop manages variants, payments and delivery.
 
-[Trace an order →](https://github.com/MohBuilds/Aries_Bakehouse/blob/main/docs/ORDERING.md)
+[Trace an order →](https://github.com/MohBuilds/AriesBakehouse/blob/main/docs/ORDERING.md)
 
 </td>
 </tr>
@@ -73,12 +73,12 @@ Follow a bakery order from the customer's basket to the kitchen. See how the sho
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/MohBuilds/Sofiat_Daud_Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/Sofiat_Daud_Portfolio/main/preview.jpg" alt="Indigo research portfolio"><br><strong>Sofiat Daud</strong></a> · Public health fieldwork</td>
-<td width="50%"><a href="https://github.com/MohBuilds/Khadijat_Muhammad_Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/Khadijat_Muhammad_Portfolio/main/preview.jpg" alt="Testing terminal on a dark interface"><br><strong>Khadijat Muhammad</strong></a> · QA automation</td>
+<td width="50%"><a href="https://github.com/MohBuilds/SofiatDaudPortfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/SofiatDaudPortfolio/main/preview.jpg" alt="Indigo research portfolio"><br><strong>Sofiat Daud</strong></a> · Public health fieldwork</td>
+<td width="50%"><a href="https://github.com/MohBuilds/KhadijatMuhammadPortfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/KhadijatMuhammadPortfolio/main/preview.jpg" alt="Testing terminal on a dark interface"><br><strong>Khadijat Muhammad</strong></a> · QA automation</td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/MohBuilds/Naseef_Abdulquadri_Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/Naseef_Abdulquadri_Portfolio/main/preview.jpg" alt="Medical student and photo gallery"><br><strong>Naseef Abdulquadri</strong></a> · Community health</td>
-<td width="50%"><a href="https://github.com/MohBuilds/Sophiat_Ismail_Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/Sophiat_Ismail_Portfolio/main/preview.jpg" alt="Health writing portfolio"><br><strong>Sophiat Ismail</strong></a> · Editorial writing</td>
+<td width="50%"><a href="https://github.com/MohBuilds/NaseefAbdulquadriPortfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/NaseefAbdulquadriPortfolio/main/preview.jpg" alt="Medical student and photo gallery"><br><strong>Naseef Abdulquadri</strong></a> · Community health</td>
+<td width="50%"><a href="https://github.com/MohBuilds/SophiatIsmailPortfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/SophiatIsmailPortfolio/main/preview.jpg" alt="Health writing portfolio"><br><strong>Sophiat Ismail</strong></a> · Editorial writing</td>
 </tr>
 </table>
 
