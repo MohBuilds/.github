@@ -14,7 +14,7 @@ Pick three places. Invite a few friends. Walk or run to hold the most ground eac
 
 ## Who could teach you tennis in Lagos this weekend?
 
-<a href="https://lobb.ng/"><img width="100%" src="https://lobb.ng/court-hero.jpg" alt="A tennis player in orange reaching for a forehand on an outdoor court"></a>
+<a href="https://lobb.ng/"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/.github/main/profile/projects/lobb.png" alt="LOBB landing page with a link to browse verified tennis coaches in Lagos"></a>
 
 **02　/　LOBB**　 ·　 [Find a coach ↗](https://lobb.ng/)
 
@@ -22,9 +22,9 @@ Your first lesson starts with a practical question. Who teaches near you, and wh
 
 ## Would you put your name on that résumé edit?
 
-<a href="https://usedrft.com/"><img width="100%" src="https://usedrft.com/brand/og-image.png" alt="DRFT shows a proposed résumé edit and lets the writer accept it or keep the original"></a>
+<a href="https://usedrft.com/"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/.github/main/profile/projects/drft.png" alt="DRFT landing page featuring Tailored. Not invented. and the résumé workspace preview"></a>
 
-**03　/　DRFT**　 ·　 [Try DRFT ↗](https://usedrft.com/)　 ·　 [Open-source skill](https://github.com/myekini/DRFT-Skill)
+**03　/　DRFT**　 ·　 [Join the DRFT waitlist ↗](https://usedrft.com/)　 ·　 [Open-source skill](https://github.com/myekini/DRFT-Skill)
 
 One résumé, five job descriptions. [Compare the five versions](https://usedrft.com/examples/one-resume-five-jobs) to see which details move up the page. In DRFT, you decide which edits sound like you.
 
@@ -73,12 +73,12 @@ Follow a bakery order from the customer's basket to the kitchen. See how the sho
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/MohBuilds/SofiatDaudPortfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/SofiatDaudPortfolio/main/preview.jpg" alt="Indigo research portfolio"><br><strong>Sofiat Daud</strong></a> · Public health fieldwork</td>
-<td width="50%"><a href="https://github.com/MohBuilds/KhadijatMuhammadPortfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/KhadijatMuhammadPortfolio/main/preview.jpg" alt="Testing terminal on a dark interface"><br><strong>Khadijat Muhammad</strong></a> · QA automation</td>
+<td width="50%"><a href="https://github.com/MohBuilds/SofiatDaud-Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/SofiatDaud-Portfolio/main/preview.jpg" alt="Indigo research portfolio"><br><strong>Sofiat Daud</strong></a> · Public health fieldwork</td>
+<td width="50%"><a href="https://github.com/MohBuilds/KhadijatMuhammad-Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/KhadijatMuhammad-Portfolio/main/preview.jpg" alt="Testing terminal on a dark interface"><br><strong>Khadijat Muhammad</strong></a> · QA automation</td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/MohBuilds/NaseefAbdulquadriPortfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/NaseefAbdulquadriPortfolio/main/preview.jpg" alt="Medical student and photo gallery"><br><strong>Naseef Abdulquadri</strong></a> · Community health</td>
-<td width="50%"><a href="https://github.com/MohBuilds/SophiatIsmailPortfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/SophiatIsmailPortfolio/main/preview.jpg" alt="Health writing portfolio"><br><strong>Sophiat Ismail</strong></a> · Editorial writing</td>
+<td width="50%"><a href="https://github.com/MohBuilds/NaseefAbdulquadri-Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/NaseefAbdulquadri-Portfolio/main/preview.jpg" alt="Medical student and photo gallery"><br><strong>Naseef Abdulquadri</strong></a> · Community health</td>
+<td width="50%"><a href="https://github.com/MohBuilds/SophiatIsmail-Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/SophiatIsmail-Portfolio/main/preview.jpg" alt="Health writing portfolio"><br><strong>Sophiat Ismail</strong></a> · Editorial writing</td>
 </tr>
 </table>
 
