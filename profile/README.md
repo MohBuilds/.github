@@ -1,8 +1,8 @@
-<img width="100%" src="https://raw.githubusercontent.com/MohBuilds/.github/main/profile/banner.png" alt="MohBuilds · Independent software studio in Lagos. Tools for finding work, learning and play.">
+<img width="100%" src="https://raw.githubusercontent.com/MohBuilds/.github/main/profile/banner.png" alt="MohBuilds Interlock · Independent software studio in Lagos. Tools for finding work, learning and play.">
 
 [**Meet the builder ↗**](https://myekini.vercel.app/)　 ·　 [LinkedIn](https://www.linkedin.com/in/myekini/)　 ·　 [Engineering work](https://github.com/myekini)　 ·　 [All repositories](https://github.com/orgs/MohBuilds/repositories)
 
-I’m **Muhammad Yekini**. I build software in Lagos for people with a specific next step in mind. Start with something you want to do today.
+I’m **Muhammad Yekini**. I run MohBuilds, an independent software studio in Lagos. Here are three things you can do with the software I build.
 
 | I want to… | Try |
 | --- | --- |
@@ -69,3 +69,6 @@ Follow a bakery order from the customer's basket to the kitchen. See how the sho
 Why did one team's cloud bill rise **$2,400** when company spending rose only **$600**? My [CostTrail walkthrough](https://github.com/myekini/CostTrail) uses a synthetic month-end close to show where the other $1,800 went.
 
 [**Explore my engineering portfolio ↗**](https://myekini.vercel.app/)　 ·　 [Talk to me on LinkedIn](https://www.linkedin.com/in/myekini/)
+
+
+[Studio logo and brand assets](https://github.com/MohBuilds/.github#the-interlock)
