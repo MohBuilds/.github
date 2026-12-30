@@ -1,8 +1,14 @@
-<img width="100%" src="https://raw.githubusercontent.com/MohBuilds/.github/main/profile/banner.png" alt="MohBuilds · Useful software for everyday problems. Muhammad Yekini, Lagos, Nigeria.">
+<img width="100%" src="https://raw.githubusercontent.com/MohBuilds/.github/main/profile/banner.png" alt="MohBuilds · Independent software studio in Lagos. Tools for finding work, learning and play.">
 
 [**Meet the builder ↗**](https://myekini.vercel.app/)　 ·　 [LinkedIn](https://www.linkedin.com/in/myekini/)　 ·　 [Engineering work](https://github.com/myekini)　 ·　 [All repositories](https://github.com/orgs/MohBuilds/repositories)
 
-I'm **Muhammad Yekini**, a data and AI engineer in Lagos. MohBuilds is my independent software studio. Most projects here start with a question I can try out with someone.
+I’m **Muhammad Yekini**. I build software in Lagos for people with a specific next step in mind. Start with something you want to do today.
+
+| I want to… | Try |
+| --- | --- |
+| Tailor my résumé without inventing experience | [DRFT](https://usedrft.com/) · [Compare five versions](https://usedrft.com/examples/one-resume-five-jobs) · [Open-source skill](https://github.com/myekini/DRFT-Skill) |
+| Learn SQL and put a data project on GitHub | [STACC](https://getstacc.org/) · Free roadmap and practice |
+| Find a tennis coach in Lagos | [LOBB](https://lobb.ng/) · Browse verified coaches and book a session |
 
 ## What if your evening walk could win your street?
 

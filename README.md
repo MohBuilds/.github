@@ -6,16 +6,14 @@
 
 ## Brand kit
 
-<img src="profile/mark.png" alt="Amber M and white diamond" width="100">
+<img src="profile/mark.png" alt="Amber M with a white cursor" width="96">
 
 | Asset | Editable | Ready to use |
 | --- | --- | --- |
-| Studio mark | [SVG](profile/mark.svg) | [512 × 512 avatar](profile/mark.png) |
-| Profile banner | [SVG](profile/banner.svg) | [1280 × 354 PNG](profile/banner.png) |
+| Studio banner | [SVG](profile/banner.svg) | [1440 × 400 PNG](profile/banner.png) |
+| Avatar | [SVG](profile/mark.svg) | [512 × 512 PNG](profile/mark.png) |
 
-The angular M leaves room for a small diamond. Its twin peaks repeat in the banner. Leave the square avatar intact so circular crops retain the silhouette.
-
-Use **#161613** for ink, **#FFB82E** for amber and **#FFF9ED** for warm white. Keep each product’s own colors in screenshots.
+The white cursor sits inside the M. Keep the full square for circular crops. Use charcoal `#0D0E0F`, amber `#D69E2E` and white `#FAFAFA`. Set headlines in DM Sans Medium and labels in JetBrains Mono Regular. Install both fonts before editing the SVGs. Use PNGs on GitHub to preserve spacing.
 
 ## Updating the showcase
 
