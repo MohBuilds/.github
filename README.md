@@ -27,6 +27,6 @@ The wordmark is drawn as paths. The banner uses DM Sans Medium and JetBrains Mon
 
 ## Updating the showcase
 
-Feature Runward, LOBB, DRFT and Stacc in that order, followed by KOBA and Aries 11 Bakehouse. Use publicly hosted artwork for private products. Start each with a question a visitor can answer by trying the product or inspecting a specific part of the code. Use public links, review screenshots for personal information and replace broken deployments with a local walkthrough. Only claim outcomes that can be checked.
+Feature Runward, LOBB, DRFT and Stacc in that order, followed by KOBA and Aries 11 Bakehouse. Capture each public landing page at 1160 × 682 in a signed-out session. Save the PNG under `profile/projects/`. Keep the numbered heading, linked screenshot, short question and action links in that order. Keep phone previews in pairs and portfolio covers at 16:10. Use public links, review screenshots for personal information and replace broken deployments with a local walkthrough. Only claim outcomes that can be checked.
 
 The profile loads images from public sites and repositories. Update the raw image URLs when a repository or screenshot moves. Check the organization overview in light and dark mode after pushing.

@@ -4,39 +4,39 @@
 
 I’m **Muhammad Yekini**. I run MohBuilds, an independent software studio in Lagos.
 
-## What if your evening walk could win your street?
+## 01　/　Runward
 
-<a href="https://who-runs-here.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/Runward/main/preview.jpg" alt="Who Runs Here, a walking league for friends"></a>
+<a href="https://who-runs-here.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/.github/main/profile/projects/runward.png" alt="Who Runs Here walking league with a four-week season and three places to claim"></a>
 
-**01　/　Runward**　 ·　 [Play Who Runs Here ↗](https://who-runs-here.vercel.app/)　 ·　 [Source](https://github.com/MohBuilds/Runward)
+Can your evening walk win your street? Pick three places, invite friends and see who holds the most ground each week.
 
-Pick three places. Invite a few friends. Walk or run to hold the most ground each week. The tricky bit is deciding what counts when a phone drifts outside the park. [Replay the GPS tests →](https://github.com/MohBuilds/Runward/blob/main/scripts/test-rules.ts)
+[**Play Who Runs Here ↗**](https://who-runs-here.vercel.app/) · [Source](https://github.com/MohBuilds/Runward) · [GPS tests](https://github.com/MohBuilds/Runward/blob/main/scripts/test-rules.ts)
 
-## Who could teach you tennis in Lagos this weekend?
+## 02　/　LOBB
 
-<a href="https://lobb.ng/"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/.github/main/profile/projects/lobb.png" alt="LOBB landing page with a link to browse verified tennis coaches in Lagos"></a>
+<a href="https://lobb.ng/"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/.github/main/profile/projects/lobb.png" alt="LOBB landing page for finding verified tennis coaches in Lagos"></a>
 
-**02　/　LOBB**　 ·　 [Find a coach ↗](https://lobb.ng/)
+Who can teach you tennis this weekend? Compare verified coaches in Lagos, see the full price and book a time that works.
 
-Your first lesson starts with a practical question. Who teaches near you, and when can you play? Browse verified coaches in Lagos, compare their profiles and book a session.
+[**Find a coach ↗**](https://lobb.ng/)
 
-## Would you put your name on that résumé edit?
+## 03　/　DRFT
 
-<a href="https://usedrft.com/"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/.github/main/profile/projects/drft.png" alt="DRFT landing page featuring Tailored. Not invented. and the résumé workspace preview"></a>
+<a href="https://usedrft.com/"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/.github/main/profile/projects/drft.png" alt="DRFT résumé editor preview below the headline Tailored. Not invented."></a>
 
-**03　/　DRFT**　 ·　 [Join the DRFT waitlist ↗](https://usedrft.com/)　 ·　 [Open-source skill](https://github.com/myekini/DRFT-Skill)
+How would you tailor one résumé for five jobs? Compare the edits and decide which details belong on the first page.
 
-One résumé, five job descriptions. [Compare the five versions](https://usedrft.com/examples/one-resume-five-jobs) to see which details move up the page. In DRFT, you decide which edits sound like you.
+[**Join the waitlist ↗**](https://usedrft.com/) · [Compare five versions](https://usedrft.com/examples/one-resume-five-jobs) · [Open-source skill](https://github.com/myekini/DRFT-Skill)
 
-## Could someone else rerun your analysis?
+## 04　/　Stacc
 
-<a href="https://getstacc.org/"><img width="100%" src="https://raw.githubusercontent.com/staccafrica/.github/main/profile/assets/stacc.png" alt="Stacc — Build work you can show. Free lessons, practice and GitHub projects."></a>
+<a href="https://getstacc.org/"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/.github/main/profile/projects/stacc.png" alt="Stacc landing page showing the data engineering roadmap, active milestone and project checks"></a>
 
-**04　/　Stacc**　 ·　 [Explore the roadmap ↗](https://getstacc.org/)　 ·　 [Project starters](https://github.com/staccafrica)
+How much did the shop receive from five orders? Start with that question, practise SQL and Python, then build a project in your own GitHub repo.
 
-Pick a question you can answer with public data. Practise Python and SQL, then put the code, tests and recommendation in your own GitHub repo. [Start Foundations for free →](https://app.getstacc.org/learn/foundations)
+[**Explore Stacc ↗**](https://getstacc.org/) · [Start Foundations](https://app.getstacc.org/learn/foundations) · [Project starters](https://github.com/staccafrica)
 
-## Two more builds to explore
+## Mobile projects
 
 <table>
 <tr>
@@ -44,7 +44,7 @@ Pick a question you can answer with public data. Practise Python and SQL, then p
 
 **05　/　KOBA**
 
-<a href="https://github.com/MohBuilds/Koba"><img width="46%" src="https://raw.githubusercontent.com/MohBuilds/Koba/main/classic.jpg" alt="KOBA Classic"> <img width="46%" src="https://raw.githubusercontent.com/MohBuilds/Koba/main/stitch.jpg" alt="KOBA Stitch"></a>
+<p align="center"><a href="https://github.com/MohBuilds/Koba"><img width="46%" src="https://raw.githubusercontent.com/MohBuilds/Koba/main/classic.jpg" alt="KOBA Classic"> <img width="46%" src="https://raw.githubusercontent.com/MohBuilds/Koba/main/stitch.jpg" alt="KOBA Stitch"></a></p>
 
 **What changes when you save ₦26,000?**
 
@@ -57,7 +57,7 @@ Try the same simulated transfer in two designs. Follow its effect on the account
 
 **06　/　Aries 11 Bakehouse**
 
-<a href="https://github.com/MohBuilds/AriesBakehouse"><img width="46%" src="https://raw.githubusercontent.com/MohBuilds/AriesBakehouse/main/public/pwa-screenshots/menu-narrow.webp" alt="Bakery menu"> <img width="46%" src="https://raw.githubusercontent.com/MohBuilds/AriesBakehouse/main/public/pwa-screenshots/toppings-narrow.webp" alt="Choosing toppings"></a>
+<p align="center"><a href="https://github.com/MohBuilds/AriesBakehouse"><img width="45%" src="https://raw.githubusercontent.com/MohBuilds/AriesBakehouse/main/public/pwa-screenshots/menu-narrow.webp" alt="Bakery menu"> <img width="45%" src="https://raw.githubusercontent.com/MohBuilds/AriesBakehouse/main/public/pwa-screenshots/toppings-narrow.webp" alt="Choosing toppings"></a></p>
 
 **What happens after you choose a topping?**
 
@@ -69,16 +69,16 @@ Follow a bakery order from the customer's basket to the kitchen. See how the sho
 </tr>
 </table>
 
-## Four portfolios, four ways to tell a story
+## Portfolio websites
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/MohBuilds/SofiatDaud-Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/SofiatDaud-Portfolio/main/preview.jpg" alt="Indigo research portfolio"><br><strong>Sofiat Daud</strong></a> · Public health fieldwork</td>
-<td width="50%"><a href="https://github.com/MohBuilds/KhadijatMuhammad-Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/KhadijatMuhammad-Portfolio/main/preview.jpg" alt="Testing terminal on a dark interface"><br><strong>Khadijat Muhammad</strong></a> · QA automation</td>
+<td width="50%" valign="top"><a href="https://github.com/MohBuilds/SofiatDaud-Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/SofiatDaud-Portfolio/main/preview.jpg" alt="Indigo research portfolio"><br><br><strong>Sofiat Daud</strong></a><br>Public health fieldwork</td>
+<td width="50%" valign="top"><a href="https://github.com/MohBuilds/KhadijatMuhammad-Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/KhadijatMuhammad-Portfolio/main/preview.jpg" alt="Testing terminal on a dark interface"><br><br><strong>Khadijat Muhammad</strong></a><br>QA automation</td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/MohBuilds/NaseefAbdulquadri-Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/NaseefAbdulquadri-Portfolio/main/preview.jpg" alt="Medical student and photo gallery"><br><strong>Naseef Abdulquadri</strong></a> · Community health</td>
-<td width="50%"><a href="https://github.com/MohBuilds/SophiatIsmail-Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/SophiatIsmail-Portfolio/main/preview.jpg" alt="Health writing portfolio"><br><strong>Sophiat Ismail</strong></a> · Editorial writing</td>
+<td width="50%" valign="top"><a href="https://github.com/MohBuilds/NaseefAbdulquadri-Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/NaseefAbdulquadri-Portfolio/main/preview.jpg" alt="Medical student and photo gallery"><br><br><strong>Naseef Abdulquadri</strong></a><br>Community health</td>
+<td width="50%" valign="top"><a href="https://github.com/MohBuilds/SophiatIsmail-Portfolio"><img width="100%" src="https://raw.githubusercontent.com/MohBuilds/SophiatIsmail-Portfolio/main/preview.jpg" alt="Health writing portfolio"><br><br><strong>Sophiat Ismail</strong></a><br>Editorial writing</td>
 </tr>
 </table>
 
@@ -87,6 +87,5 @@ Follow a bakery order from the customer's basket to the kitchen. See how the sho
 Why did one team's cloud bill rise **$2,400** when company spending rose only **$600**? My [CostTrail walkthrough](https://github.com/myekini/CostTrail) uses a synthetic month-end close to show where the other $1,800 went.
 
 [**Explore my engineering portfolio ↗**](https://myekini.vercel.app/)　 ·　 [Talk to me on LinkedIn](https://www.linkedin.com/in/myekini/)
-
 
 [Studio logo and brand assets](https://github.com/MohBuilds/.github#the-interlock)
