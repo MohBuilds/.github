@@ -2,13 +2,7 @@
 
 [**Meet the builder ↗**](https://myekini.vercel.app/)　 ·　 [LinkedIn](https://www.linkedin.com/in/myekini/)　 ·　 [Engineering work](https://github.com/myekini)　 ·　 [All repositories](https://github.com/orgs/MohBuilds/repositories)
 
-I’m **Muhammad Yekini**. I run MohBuilds, an independent software studio in Lagos. Here are three things you can do with the software I build.
-
-| I want to… | Try |
-| --- | --- |
-| Tailor my résumé without inventing experience | [DRFT](https://usedrft.com/) · [Compare five versions](https://usedrft.com/examples/one-resume-five-jobs) · [Open-source skill](https://github.com/myekini/DRFT-Skill) |
-| Learn SQL and put a data project on GitHub | [STACC](https://getstacc.org/) · Free roadmap and practice |
-| Find a tennis coach in Lagos | [LOBB](https://lobb.ng/) · Browse verified coaches and book a session |
+I’m **Muhammad Yekini**. I run MohBuilds, an independent software studio in Lagos.
 
 ## What if your evening walk could win your street?
 
@@ -18,13 +12,37 @@ I’m **Muhammad Yekini**. I run MohBuilds, an independent software studio in La
 
 Pick three places. Invite a few friends. Walk or run to hold the most ground each week. The tricky bit is deciding what counts when a phone drifts outside the park. [Replay the GPS tests →](https://github.com/MohBuilds/Runward/blob/main/scripts/test-rules.ts)
 
+## Who could teach you tennis in Lagos this weekend?
+
+<a href="https://lobb.ng/"><img width="100%" src="https://lobb.ng/court-hero.jpg" alt="A tennis player in orange reaching for a forehand on an outdoor court"></a>
+
+**02　/　LOBB**　 ·　 [Find a coach ↗](https://lobb.ng/)
+
+Your first lesson starts with a practical question. Who teaches near you, and when can you play? Browse verified coaches in Lagos, compare their profiles and book a session.
+
+## Would you put your name on that résumé edit?
+
+<a href="https://usedrft.com/"><img width="100%" src="https://usedrft.com/brand/og-image.png" alt="DRFT shows a proposed résumé edit and lets the writer accept it or keep the original"></a>
+
+**03　/　DRFT**　 ·　 [Try DRFT ↗](https://usedrft.com/)　 ·　 [Open-source skill](https://github.com/myekini/DRFT-Skill)
+
+One résumé, five job descriptions. [Compare the five versions](https://usedrft.com/examples/one-resume-five-jobs) to see which details move up the page. In DRFT, you decide which edits sound like you.
+
+## Could someone else rerun your analysis?
+
+<a href="https://getstacc.org/"><img width="100%" src="https://raw.githubusercontent.com/staccafrica/.github/main/profile/assets/stacc.png" alt="Stacc — Build work you can show. Free lessons, practice and GitHub projects."></a>
+
+**04　/　Stacc**　 ·　 [Explore the roadmap ↗](https://getstacc.org/)　 ·　 [Project starters](https://github.com/staccafrica)
+
+Pick a question you can answer with public data. Practise Python and SQL, then put the code, tests and recommendation in your own GitHub repo. [Start Foundations for free →](https://app.getstacc.org/learn/foundations)
+
 ## Two more builds to explore
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**02　/　KOBA**
+**05　/　KOBA**
 
 <a href="https://github.com/MohBuilds/Koba"><img width="46%" src="https://raw.githubusercontent.com/MohBuilds/Koba/main/classic.jpg" alt="KOBA Classic"> <img width="46%" src="https://raw.githubusercontent.com/MohBuilds/Koba/main/stitch.jpg" alt="KOBA Stitch"></a>
 
@@ -37,7 +55,7 @@ Try the same simulated transfer in two designs. Follow its effect on the account
 </td>
 <td width="50%" valign="top">
 
-**03　/　Aries 11 Bakehouse**
+**06　/　Aries 11 Bakehouse**
 
 <a href="https://github.com/MohBuilds/Aries_Bakehouse"><img width="46%" src="https://raw.githubusercontent.com/MohBuilds/Aries_Bakehouse/main/public/pwa-screenshots/menu-narrow.webp" alt="Bakery menu"> <img width="46%" src="https://raw.githubusercontent.com/MohBuilds/Aries_Bakehouse/main/public/pwa-screenshots/toppings-narrow.webp" alt="Choosing toppings"></a>
 

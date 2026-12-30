@@ -27,6 +27,6 @@ The wordmark is drawn as paths. The banner uses DM Sans Medium and JetBrains Mon
 
 ## Updating the showcase
 
-Keep three featured builds. Start each with a question a visitor can answer by trying the product or inspecting a specific part of the code. Use public links, review screenshots for personal information and replace broken deployments with a local walkthrough. Only claim outcomes that can be checked.
+Feature Runward, LOBB, DRFT and Stacc in that order, followed by KOBA and Aries 11 Bakehouse. Use publicly hosted artwork for private products. Start each with a question a visitor can answer by trying the product or inspecting a specific part of the code. Use public links, review screenshots for personal information and replace broken deployments with a local walkthrough. Only claim outcomes that can be checked.
 
-The profile loads images from public repositories. Update the raw image URLs when a repository or screenshot moves. Check the organization overview in light and dark mode after pushing.
+The profile loads images from public sites and repositories. Update the raw image URLs when a repository or screenshot moves. Check the organization overview in light and dark mode after pushing.
